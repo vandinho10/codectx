@@ -6,6 +6,9 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ## [Não lançado]
 
+### Alterado
+- Release: `actions/checkout` 7.0.1, `upload-artifact` 7.0.2, `download-artifact` 8.0.2 e `softprops/action-gh-release` 3.1.1, fixadas por SHA.
+
 ### Documentação
 - `docs/README.md` reescrito para a v1.4.1: todas as opções da CLI,
   subcomandos `config`/`update`, códigos de saída, caminhos de configuração,
